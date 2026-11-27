@@ -1,0 +1,23 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Eau BRIVAL",
+        "description": "Identifiants de ton espace client BRIVAL (brivalsmaepob.monespace.eau.veolia.fr).",
+        "data": {
+          "email": "E-mail",
+          "password": "Mot de passe",
+          "abonnement": "Numéro d'abonnement"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Identifiants refusés par BRIVAL.",
+      "cannot_connect": "Impossible de joindre l'espace client BRIVAL.",
+      "no_meter": "Aucun compteur trouvé pour cet abonnement."
+    },
+    "abort": {
+      "already_configured": "Cet abonnement est déjà configuré."
+    }
+  }
+}

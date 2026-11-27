@@ -1,0 +1,16 @@
+{
+  "domain": "brival_eau",
+  "name": "Eau BRIVAL (non officiel)",
+  "codeowners": [
+    "@SteevenR"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "recorder"
+  ],
+  "documentation": "https://github.com/SteevenR/ha-brival-eau",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/SteevenR/ha-brival-eau/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

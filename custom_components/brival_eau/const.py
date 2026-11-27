@@ -1,0 +1,7 @@
+"""Constantes de l'intégration Eau BRIVAL."""
+DOMAIN = "brival_eau"
+POOL_ID = "eu-west-3_vmPwprWhq"
+CLIENT_ID = "4bdk3i8pq1ibpva1cahdsgbigm"
+BASE_URL = "https://prd-ael-sirius-backend.istefr.fr"
+STAT_ID = f"{DOMAIN}:consommation_eau"
+CONF_ABONNEMENT = "abonnement"
