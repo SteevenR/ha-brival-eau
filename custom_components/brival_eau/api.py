@@ -100,17 +100,6 @@ class BrivalApi:
         self._id_token = None
         raise BrivalAuthError(f"Accès refusé par l'API (HTTP {last})")
 
-    async def sonde(self, path: str, params: dict) -> tuple[int, str]:
-        """Appel brut (diagnostic) : renvoie le code HTTP et le début du corps."""
-        await self._tokens()
-        hdr = dict(self._headers_candidates())[self._header_mode or "id_bearer"]
-        async with self.session.get(
-            BASE_URL + path,
-            params=params,
-            headers={"Authorization": hdr, "Accept": "application/json"},
-        ) as resp:
-            return resp.status, (await resp.text())[:700]
-
     async def facturation(self, abonnement: str) -> dict:
         return await self.get(f"/abonnements/{abonnement}/facturation") or {}
 
