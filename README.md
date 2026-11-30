@@ -1,5 +1,7 @@
 # Eau BRIVAL (non officiel) — Home Assistant
 
+> 🚧 **Expérimental — ne pas utiliser pour l'instant.** Depuis fin novembre 2026, l'API de l'espace client refuse les requêtes de l'intégration (HTTP 403), alors que le site fonctionne dans un navigateur. Tant que la cause n'est pas comprise, l'intégration n'est pas proposée dans la liste officielle et peut ne pas fonctionner.
+
 Intégration Home Assistant **non officielle** qui récupère votre **consommation d'eau jour par jour** depuis votre espace client **BRIVAL – L'eau de l'Ouest Briard** (brivalsmaepob.monespace.eau.veolia.fr), pour les abonnés équipés d'un compteur télérelevé.
 
 > ⚠️ Projet indépendant, **sans lien avec BRIVAL, le SMAEP de l'Ouest Briard ni Veolia**. Il utilise, avec **vos propres identifiants**, les mêmes données que celles affichées dans votre espace client, et peut cesser de fonctionner si le site change. Utilisez-le pour votre propre abonnement uniquement.
